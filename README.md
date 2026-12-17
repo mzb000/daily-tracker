@@ -381,6 +381,13 @@ Welcome to the **Machine Learning & Data Science Daily Lab**! This repository is
 - 📓 **[05_video_diffusion_and_temporal_attention.ipynb](22-multimodal-foundation-models/05_video_diffusion_and_temporal_attention.ipynb)**: Video diffusion models, factorized spatio-temporal attention, and cross-frame physical consistency.
 - 📓 **[06_multimodal_rag_colpali_pdf_indexing.ipynb](22-multimodal-foundation-models/06_multimodal_rag_colpali_pdf_indexing.ipynb)**: ColPali OCR-free multimodal document retrieval, visual page screenshot embeddings, and late interaction MaxSim.
 
+
+- 🔬 **[07_siglip_and_sigmoid_contrastive_pretraining.ipynb](22-multimodal-foundation-models/07_siglip_and_sigmoid_contrastive_pretraining.ipynb)**: Contrastive Pretraining: SigLIP pairwise sigmoid loss vs CLIP InfoNCE, batch-size independence, negative bias init, and chunked scaling.
+- 🔬 **[08_anyres_dynamic_high_resolution_tiling.ipynb](22-multimodal-foundation-models/08_anyres_dynamic_high_resolution_tiling.ipynb)**: High-Resolution Vision: AnyRes dynamic aspect-ratio tiling, 2D spatial unpadding, visual token budgets, and NaViT Patch n' Pack.
+- 🔬 **[09_perceiver_resampler_and_qformer_token_compression.ipynb](22-multimodal-foundation-models/09_perceiver_resampler_and_qformer_token_compression.ipynb)**: Visual Bottlenecks: Perceiver Resampler and Q-Former cross-attention compression, ITC/ITM/ITG masking, and KV-cache reduction.
+- 🔬 **[10_unified_autoregressive_multimodal_vq_tokenization.ipynb](22-multimodal-foundation-models/10_unified_autoregressive_multimodal_vq_tokenization.ipynb)**: Unified Early-Fusion: VQ-VAE discrete visual codebooks, straight-through gradient estimator, interleaved sequences, and QK-Norm stability.
+- 🔬 **[11_audio_visual_alignment_and_speech_tokenizers.ipynb](22-multimodal-foundation-models/11_audio_visual_alignment_and_speech_tokenizers.ipynb)**: Omni-Modal Audio-Visual: Hann-windowed Log-Mel spectrograms, multi-stage RVQ delay patterns, and temporal lag synchronization.
+- 🔬 **[12_multimodal_hallucination_mitigation_and_vcd_decoding.ipynb](22-multimodal-foundation-models/12_multimodal_hallucination_mitigation_and_vcd_decoding.ipynb)**: Grounding & Safety: Visual Contrastive Decoding (VCD) with Adaptive Plausibility Constraint, CHAIR/POPE benchmarks, and temperature calibration.
 ---
 
 ### 📍 Week 23: Next-Gen AI Reasoning, MCTS & Test-Time Compute
