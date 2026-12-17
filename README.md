@@ -398,6 +398,13 @@ Welcome to the **Machine Learning & Data Science Daily Lab**! This repository is
 - 📓 **[05_self_correction_and_backtracking_agents.ipynb](23-nextgen-reasoning-and-test-time-compute/05_self_correction_and_backtracking_agents.ipynb)**: Automated reasoning reflection, state backtracking, and hypothesis pruning from scratch.
 - 📓 **[06_synthetic_reasoning_data_generation_rejection_sampling.ipynb](23-nextgen-reasoning-and-test-time-compute/06_synthetic_reasoning_data_generation_rejection_sampling.ipynb)**: Synthetic reasoning data generation, deterministic verifier rejection sampling, and golden SFT curation.
 
+
+- 🔬 **[07_grpo_group_relative_policy_optimization_rlvr.ipynb](23-nextgen-reasoning-and-test-time-compute/07_grpo_group_relative_policy_optimization_rlvr.ipynb)**: DeepSeek-R1 RLVR: GRPO critic-free group-relative advantage estimation, clipped surrogate optimization, and Schulman $k_3$ KL regularization.
+- 🔬 **[08_beam_search_and_lookahead_with_process_reward_models.ipynb](23-nextgen-reasoning-and-test-time-compute/08_beam_search_and_lookahead_with_process_reward_models.ipynb)**: Test-Time Tree Search: PRM-guided step-level beam search, non-myopic lookahead rollouts, and compute-optimal difficulty scaling.
+- 🔬 **[09_budget_forcing_and_adaptive_thinking_tokens.ipynb](23-nextgen-reasoning-and-test-time-compute/09_budget_forcing_and_adaptive_thinking_tokens.ipynb)**: Adaptive Thinking Budgets: s1 budget forcing ("Wait" continuation vs early stopping), entropy-triggered deliberation, and latency-accuracy Pareto frontiers.
+- 🔬 **[10_latent_space_reasoning_and_continuous_thought.ipynb](23-nextgen-reasoning-and-test-time-compute/10_latent_space_reasoning_and_continuous_thought.ipynb)**: Latent-Space Reasoning: Coconut continuous thought superposition, weight-tied recurrent depth extrapolation, and end-to-end BPTT vs discrete CoT.
+- 🔬 **[11_self_consistency_weighted_voting_and_best_of_n.ipynb](23-nextgen-reasoning-and-test-time-compute/11_self_consistency_weighted_voting_and_best_of_n.ipynb)**: Scaling Estimators: Unbiased Codex $\text{pass@}k$ MVUE vs $\text{maj@}k$, PRM-weighted self-consistency, and Best-of-$N$ Goodhart collapse mitigation.
+- 🔬 **[12_neuro_symbolic_verification_and_formal_proof_search.ipynb](23-nextgen-reasoning-and-test-time-compute/12_neuro_symbolic_verification_and_formal_proof_search.ipynb)**: Formal Verification: Trusted natural deduction kernel, neuro-symbolic best-first proof search, and verifier-guided step-level self-correction.
 ---
 
 ## 🎯 Daily Cadence & Code Quality
