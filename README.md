@@ -407,6 +407,20 @@ Welcome to the **Machine Learning & Data Science Daily Lab**! This repository is
 - 🔬 **[12_neuro_symbolic_verification_and_formal_proof_search.ipynb](23-nextgen-reasoning-and-test-time-compute/12_neuro_symbolic_verification_and_formal_proof_search.ipynb)**: Formal Verification: Trusted natural deduction kernel, neuro-symbolic best-first proof search, and verifier-guided step-level self-correction.
 ---
 
+### 📍 Week 24: Mechanistic Interpretability & AI Safety
+- 📓 **[01_superposition_and_polysemantic_neurons.ipynb](24-mechanistic-interpretability-and-ai-safety/01_superposition_and_polysemantic_neurons.ipynb)**: Toy models of superposition, feature sparsity regimes, and interference geometry in bottleneck linear networks.
+- 📓 **[02_sparse_autoencoders_sae_feature_dictionary.ipynb](24-mechanistic-interpretability-and-ai-safety/02_sparse_autoencoders_sae_feature_dictionary.ipynb)**: Sparse Autoencoders (SAEs), overcomplete dictionary learning, L1/Top-K sparsity, and dead-feature resampling.
+- 📓 **[03_activation_patching_and_causal_tracing.ipynb](24-mechanistic-interpretability-and-ai-safety/03_activation_patching_and_causal_tracing.ipynb)**: Activation patching, causal mediation analysis, clean-vs-corrupted runs, and isolating decisive circuit components.
+- 📓 **[04_induction_heads_and_in_context_learning.ipynb](24-mechanistic-interpretability-and-ai-safety/04_induction_heads_and_in_context_learning.ipynb)**: Induction head circuits, QK/OV composition across attention layers, and mechanistic emergence of in-context learning.
+- 📓 **[05_logit_lens_and_tuned_lens_probing.ipynb](24-mechanistic-interpretability-and-ai-safety/05_logit_lens_and_tuned_lens_probing.ipynb)**: Residual stream decoding with Logit Lens, learned affine Tuned Lens translators, and layerwise KL divergence tracking.
+- 📓 **[06_linear_probing_and_representation_geometry.ipynb](24-mechanistic-interpretability-and-ai-safety/06_linear_probing_and_representation_geometry.ipynb)**: Linear Representation Hypothesis, logistic probes, selectivity control tasks, and truth/sentiment direction geometry.
+
+
+- 🔬 **[07_transcoders_and_mlp_circuit_attribution.ipynb](24-mechanistic-interpretability-and-ai-safety/07_transcoders_and_mlp_circuit_attribution.ipynb)**: Sparse Transcoders: Replacing opaque MLP blocks with interpretable input-to-output feature graphs for circuit tracing.
+- 🔬 **[08_path_patching_and_automated_circuit_discovery.ipynb](24-mechanistic-interpretability-and-ai-safety/08_path_patching_and_automated_circuit_discovery.ipynb)**: Circuit Discovery: Edge-level path patching, ACDC iterative pruning, and faithfulness-vs-minimality trade-offs.
+- 🔬 **[09_attribution_patching_gradient_approximations.ipynb](24-mechanistic-interpretability-and-ai-safety/09_attribution_patching_gradient_approximations.ipynb)**: Scalable Interpretability: First-order Taylor Attribution Patching reducing O(N) forward passes to two backward passes.
+---
+
 ## 🎯 Daily Cadence & Code Quality
 - **Pure Jupyter Notebook Format (`.ipynb`)**: Directly viewable in your browser on GitHub.
 - **Deep Explanations**: Theory, math derivations, line-by-line commentary, and interview Q&As.
