@@ -419,6 +419,36 @@ Welcome to the **Machine Learning & Data Science Daily Lab**! This repository is
 - 🔬 **[07_transcoders_and_mlp_circuit_attribution.ipynb](24-mechanistic-interpretability-and-ai-safety/07_transcoders_and_mlp_circuit_attribution.ipynb)**: Sparse Transcoders: Replacing opaque MLP blocks with interpretable input-to-output feature graphs for circuit tracing.
 - 🔬 **[08_path_patching_and_automated_circuit_discovery.ipynb](24-mechanistic-interpretability-and-ai-safety/08_path_patching_and_automated_circuit_discovery.ipynb)**: Circuit Discovery: Edge-level path patching, ACDC iterative pruning, and faithfulness-vs-minimality trade-offs.
 - 🔬 **[09_attribution_patching_gradient_approximations.ipynb](24-mechanistic-interpretability-and-ai-safety/09_attribution_patching_gradient_approximations.ipynb)**: Scalable Interpretability: First-order Taylor Attribution Patching reducing O(N) forward passes to two backward passes.
+- 🔬 **[10_activation_steering_and_contrastive_vectors.ipynb](24-mechanistic-interpretability-and-ai-safety/10_activation_steering_and_contrastive_vectors.ipynb)**: Representation Engineering: Contrastive Activation Addition (CAA), steering multipliers, and directional ablation.
+- 🔬 **[11_grokking_and_modular_arithmetic_circuits.ipynb](24-mechanistic-interpretability-and-ai-safety/11_grokking_and_modular_arithmetic_circuits.ipynb)**: Mechanistic Grokking: Memorization-to-generalization phase transitions, weight decay pressure, and Fourier circuits.
+- 🔬 **[12_scalable_oversight_and_weak_to_strong_generalization.ipynb](24-mechanistic-interpretability-and-ai-safety/12_scalable_oversight_and_weak_to_strong_generalization.ipynb)**: AI Alignment Theory: Weak-to-strong generalization, auxiliary confidence losses, and Performance Gap Recovered (PGR).
+---
+
+### 📍 Week 25: Post-Training, Reward Modeling & Alignment Engineering
+- 📓 **[01_bradley_terry_reward_modeling_scratch.ipynb](25-post-training-and-alignment-engineering/01_bradley_terry_reward_modeling_scratch.ipynb)**: Pairwise Bradley-Terry reward modeling, preference margin objectives, and reward score centering from scratch.
+- 📓 **[02_reward_hacking_and_goodharts_law_kl_control.ipynb](25-post-training-and-alignment-engineering/02_reward_hacking_and_goodharts_law_kl_control.ipynb)**: Goodhart's Law in RLHF, proxy-vs-gold reward overoptimization curves, and adaptive KL divergence regularization.
+- 📓 **[03_simpo_length_normalized_preference_optimization.ipynb](25-post-training-and-alignment-engineering/03_simpo_length_normalized_preference_optimization.ipynb)**: Simple Preference Optimization (SimPO), reference-free length-normalized log-likelihoods, and target margin tuning.
+- 📓 **[04_ipo_and_cpo_preference_loss_families.ipynb](25-post-training-and-alignment-engineering/04_ipo_and_cpo_preference_loss_families.ipynb)**: Comparing DPO, Identity Preference Optimization (IPO), and Contrastive Preference Optimization (CPO) under noisy pairs.
+- 📓 **[05_rloo_reinforce_leave_one_out_alignment.ipynb](25-post-training-and-alignment-engineering/05_rloo_reinforce_leave_one_out_alignment.ipynb)**: REINFORCE Leave-One-Out (RLOO) baselines, critic-free variance reduction, and multi-sample sequence-level RL.
+- 📓 **[06_online_iterative_dpo_and_self_play_spin.ipynb](25-post-training-and-alignment-engineering/06_online_iterative_dpo_and_self_play_spin.ipynb)**: Offline vs online preference shift, iterative DPO data refresh loops, and Self-Play Fine-Tuning (SPIN).
+
+
+- 🔬 **[07_multi_objective_rlhf_pareto_alignment.ipynb](25-post-training-and-alignment-engineering/07_multi_objective_rlhf_pareto_alignment.ipynb)**: Multi-Objective Alignment: Helpfulness vs harmlessness Pareto frontiers, Rewarded Soups, and dynamic preference conditioning.
+- 🔬 **[08_sft_data_curation_deita_and_quality_filtering.ipynb](25-post-training-and-alignment-engineering/08_sft_data_curation_deita_and_quality_filtering.ipynb)**: Post-Training Data Engineering: Complexity-quality scoring (DEITA), semantic deduplication, and curriculum mixing.
+- 🔬 **[09_model_merging_ties_dare_and_slerp.ipynb](25-post-training-and-alignment-engineering/09_model_merging_ties_dare_and_slerp.ipynb)**: Weight-Space Composition: Task arithmetic, TIES sign election, DARE sparsification, and SLERP spherical merging.
+- 🔬 **[10_synthetic_preference_generation_ultrafeedback.ipynb](25-post-training-and-alignment-engineering/10_synthetic_preference_generation_ultrafeedback.ipynb)**: Alignment Data Flywheels: UltraFeedback-style multi-aspect preference synthesis, calibration, and margin filtering.
+- 🔬 **[11_catastrophic_forgetting_and_ewc_regularization.ipynb](25-post-training-and-alignment-engineering/11_catastrophic_forgetting_and_ewc_regularization.ipynb)**: Continual Post-Training: Diagonal Fisher Information approximation, Elastic Weight Consolidation (EWC), and alignment tax.
+- 🔬 **[12_verifiable_reward_shaping_and_curriculum_rl.ipynb](25-post-training-and-alignment-engineering/12_verifiable_reward_shaping_and_curriculum_rl.ipynb)**: RLVR Engineering: Dynamic difficulty sampling to avoid zero-variance reward groups and format-correctness shaping.
+---
+
+### 📍 Week 26: World Models, VLA Architectures & Embodied AI
+- 📓 **[01_rssm_recurrent_state_space_world_models.ipynb](26-world-models-and-embodied-ai/01_rssm_recurrent_state_space_world_models.ipynb)**: Dreamer-style Recurrent State-Space Models (RSSM), prior-vs-posterior KL balancing, and latent imagination rollouts.
+- 📓 **[02_jepa_joint_embedding_predictive_architecture.ipynb](26-world-models-and-embodied-ai/02_jepa_joint_embedding_predictive_architecture.ipynb)**: I-JEPA and V-JEPA latent predictive learning, exponential moving average target encoders, and variance-covariance regularization.
+- 📓 **[03_action_chunking_transformers_act_imitation.ipynb](26-world-models-and-embodied-ai/03_action_chunking_transformers_act_imitation.ipynb)**: Action Chunking with Transformers (ACT), reducing imitation compounding errors, and smooth temporal ensembling.
+- 📓 **[04_diffusion_policy_visuomotor_control.ipynb](26-world-models-and-embodied-ai/04_diffusion_policy_visuomotor_control.ipynb)**: Diffusion Policy: Modeling multimodal action distributions without mode averaging via receding-horizon denoising.
+- 📓 **[05_vision_language_action_vla_tokenization.ipynb](26-world-models-and-embodied-ai/05_vision_language_action_vla_tokenization.ipynb)**: RT-2 / OpenVLA action tokenization: Quantizing continuous 7-DoF end-effector deltas into autoregressive language tokens.
+- 📓 **[06_model_predictive_control_mpc_cem_planning.ipynb](26-world-models-and-embodied-ai/06_model_predictive_control_mpc_cem_planning.ipynb)**: Sampling-based Model Predictive Control (MPC) using the Cross-Entropy Method (CEM) and elite trajectory refitting.
+
 ---
 
 ## 🎯 Daily Cadence & Code Quality
