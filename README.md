@@ -449,6 +449,19 @@ Welcome to the **Machine Learning & Data Science Daily Lab**! This repository is
 - 📓 **[05_vision_language_action_vla_tokenization.ipynb](26-world-models-and-embodied-ai/05_vision_language_action_vla_tokenization.ipynb)**: RT-2 / OpenVLA action tokenization: Quantizing continuous 7-DoF end-effector deltas into autoregressive language tokens.
 - 📓 **[06_model_predictive_control_mpc_cem_planning.ipynb](26-world-models-and-embodied-ai/06_model_predictive_control_mpc_cem_planning.ipynb)**: Sampling-based Model Predictive Control (MPC) using the Cross-Entropy Method (CEM) and elite trajectory refitting.
 
+
+- 🔬 **[07_behavioral_cloning_and_dagger_covariate_shift.ipynb](26-world-models-and-embodied-ai/07_behavioral_cloning_and_dagger_covariate_shift.ipynb)**: Imitation Learning Theory: Proving O(T^2) compounding error in Behavioral Cloning and O(T) reduction via DAgger.
+- 🔬 **[08_sim_to_real_domain_randomization_transfer.ipynb](26-world-models-and-embodied-ai/08_sim_to_real_domain_randomization_transfer.ipynb)**: Sim-to-Real Robotics: Friction/mass domain randomization, implicit system identification, and worst-case robustness.
+- 🔬 **[09_inverse_kinematics_jacobian_damped_least_squares.ipynb](26-world-models-and-embodied-ai/09_inverse_kinematics_jacobian_damped_least_squares.ipynb)**: Embodied Geometry: Multi-link forward kinematics, Jacobian pseudoinverse, and damped least-squares singularity handling.
+- 🔬 **[10_occupancy_grids_and_3d_spatial_scene_graphs.ipynb](26-world-models-and-embodied-ai/10_occupancy_grids_and_3d_spatial_scene_graphs.ipynb)**: Embodied Spatial Memory: Log-odds Bayesian occupancy grids, sensor ray updates, and semantic object relation graphs.
+- 🔬 **[11_hierarchical_skill_chaining_and_options_framework.ipynb](26-world-models-and-embodied-ai/11_hierarchical_skill_chaining_and_options_framework.ipynb)**: Long-Horizon Control: Sutton's Options Framework, temporal abstraction, and language-grounded subgoal planners.
+- 🔬 **[12_interactive_video_world_simulators_genie_style.ipynb](26-world-models-and-embodied-ai/12_interactive_video_world_simulators_genie_style.ipynb)**: Interactive World Models: Genie-style unsupervised latent action discovery and controllable frame-to-frame rollout dynamics.
+---
+
+### 📍 Week 27: Advanced Diffusion, Flow Matching & Consistency Models
+- 📓 **[01_diffusion_transformers_dit_adaln_zero.ipynb](27-advanced-diffusion-and-flow-matching/01_diffusion_transformers_dit_adaln_zero.ipynb)**: Diffusion Transformers (DiT), timestep/class modulation via adaLN-Zero, and compute-vs-FID scaling properties.
+- 📓 **[02_optimal_transport_conditional_flow_matching.ipynb](27-advanced-diffusion-and-flow-matching/02_optimal_transport_conditional_flow_matching.ipynb)**: Optimal Transport Conditional Flow Matching (OT-CFM), Sinkhorn minibatch pairing, and low-curvature trajectories.
+
 ---
 
 ## 🎯 Daily Cadence & Code Quality
