@@ -461,6 +461,25 @@ Welcome to the **Machine Learning & Data Science Daily Lab**! This repository is
 ### 📍 Week 27: Advanced Diffusion, Flow Matching & Consistency Models
 - 📓 **[01_diffusion_transformers_dit_adaln_zero.ipynb](27-advanced-diffusion-and-flow-matching/01_diffusion_transformers_dit_adaln_zero.ipynb)**: Diffusion Transformers (DiT), timestep/class modulation via adaLN-Zero, and compute-vs-FID scaling properties.
 - 📓 **[02_optimal_transport_conditional_flow_matching.ipynb](27-advanced-diffusion-and-flow-matching/02_optimal_transport_conditional_flow_matching.ipynb)**: Optimal Transport Conditional Flow Matching (OT-CFM), Sinkhorn minibatch pairing, and low-curvature trajectories.
+- 📓 **[03_rectified_flow_reflow_straightening.ipynb](27-advanced-diffusion-and-flow-matching/03_rectified_flow_reflow_straightening.ipynb)**: Rectified Flow Reflow iterations eliminating crossing ODE trajectories for 1-to-2 step generative sampling.
+- 📓 **[04_mm_dit_multimodal_joint_attention_sd3.ipynb](27-advanced-diffusion-and-flow-matching/04_mm_dit_multimodal_joint_attention_sd3.ipynb)**: Multimodal Diffusion Transformers (MM-DiT) using modality-specific QKV weights with unified bidirectional attention.
+- 📓 **[05_discrete_masked_diffusion_language_models.ipynb](27-advanced-diffusion-and-flow-matching/05_discrete_masked_diffusion_language_models.ipynb)**: Discrete Masked Diffusion Language Models (MDLM), absorbing-state forward corruption, and iterative confidence unmasking.
+- 📓 **[06_consistency_training_and_shortcut_models.ipynb](27-advanced-diffusion-and-flow-matching/06_consistency_training_and_shortcut_models.ipynb)**: Consistency Training and Shortcut Models conditioning directly on step size d to bridge 1-step and multi-step flows.
+
+
+- 🔬 **[07_ddim_and_rectified_flow_inversion_editing.ipynb](27-advanced-diffusion-and-flow-matching/07_ddim_and_rectified_flow_inversion_editing.ipynb)**: Generative Editing: Deterministic DDIM and RF-Inversion, reconstruction drift bounds, and guided trajectory manipulation.
+- 🔬 **[08_autoguidance_and_guidance_interval_scheduling.ipynb](27-advanced-diffusion-and-flow-matching/08_autoguidance_and_guidance_interval_scheduling.ipynb)**: Precision Guidance: Karras Autoguidance and limited-interval CFG boosting sample fidelity without diversity collapse.
+- 🔬 **[09_score_distillation_sampling_sds_3d_generation.ipynb](27-advanced-diffusion-and-flow-matching/09_score_distillation_sampling_sds_3d_generation.ipynb)**: Text-to-3D Foundations: Score Distillation Sampling (SDS), omitting the U-Net Jacobian, and VSD over-saturation fixes.
+- 🔬 **[10_noise_schedules_cosine_lognorm_snr_weighting.ipynb](27-advanced-diffusion-and-flow-matching/10_noise_schedules_cosine_lognorm_snr_weighting.ipynb)**: Diffusion Optimization: Log-SNR parameterization, Min-SNR loss weighting, logit-normal sampling, and resolution shifting.
+- 🔬 **[11_diffusion_dpo_preference_alignment_for_images.ipynb](27-advanced-diffusion-and-flow-matching/11_diffusion_dpo_preference_alignment_for_images.ipynb)**: Aligning Generative Vision: Diffusion-DPO objective derivation over noisy latent pairs and human aesthetic preference tuning.
+- 🔬 **[12_generative_eval_fid_precision_recall_and_vbench.ipynb](27-advanced-diffusion-and-flow-matching/12_generative_eval_fid_precision_recall_and_vbench.ipynb)**: Evaluating Generators: Frechet Inception Distance (FID) matrix math, manifold precision/recall, and mode-collapse detection.
+---
+
+### 📍 Week 28: Distributed ML Systems, Collectives & GPU Kernel Engineering
+- 📓 **[01_roofline_model_and_arithmetic_intensity_analysis.ipynb](28-distributed-ml-systems-and-gpu-kernels/01_roofline_model_and_arithmetic_intensity_analysis.ipynb)**: Hardware Roofline modeling, FLOPs-to-byte ridge point analysis, and classifying LLM prefill vs decode bottlenecks.
+- 📓 **[02_flash_attention_2_and_3_warp_tiling_math.ipynb](28-distributed-ml-systems-and-gpu-kernels/02_flash_attention_2_and_3_warp_tiling_math.ipynb)**: Exact FlashAttention block-wise tiling, numerically stable online softmax rescaling, and async warp-group overlap.
+- 📓 **[03_ring_attention_and_context_parallelism.ipynb](28-distributed-ml-systems-and-gpu-kernels/03_ring_attention_and_context_parallelism.ipynb)**: Ring Attention across multi-GPU rings, causal triangular load imbalance, and Striped/Zig-Zag sequence partitioning.
+- 📓 **[04_3d_parallelism_memory_and_comm_cost_model.ipynb](28-distributed-ml-systems-and-gpu-kernels/04_3d_parallelism_memory_and_comm_cost_model.ipynb)**: Analytical cluster planner combining Data, Tensor, and Pipeline Parallelism across intra-node NVLink and inter-node fabrics.
 
 ---
 
