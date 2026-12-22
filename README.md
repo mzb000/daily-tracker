@@ -480,6 +480,20 @@ Welcome to the **Machine Learning & Data Science Daily Lab**! This repository is
 - 📓 **[02_flash_attention_2_and_3_warp_tiling_math.ipynb](28-distributed-ml-systems-and-gpu-kernels/02_flash_attention_2_and_3_warp_tiling_math.ipynb)**: Exact FlashAttention block-wise tiling, numerically stable online softmax rescaling, and async warp-group overlap.
 - 📓 **[03_ring_attention_and_context_parallelism.ipynb](28-distributed-ml-systems-and-gpu-kernels/03_ring_attention_and_context_parallelism.ipynb)**: Ring Attention across multi-GPU rings, causal triangular load imbalance, and Striped/Zig-Zag sequence partitioning.
 - 📓 **[04_3d_parallelism_memory_and_comm_cost_model.ipynb](28-distributed-ml-systems-and-gpu-kernels/04_3d_parallelism_memory_and_comm_cost_model.ipynb)**: Analytical cluster planner combining Data, Tensor, and Pipeline Parallelism across intra-node NVLink and inter-node fabrics.
+- 📓 **[05_zero_bubble_and_dualpipe_pipeline_scheduling.ipynb](28-distributed-ml-systems-and-gpu-kernels/05_zero_bubble_and_dualpipe_pipeline_scheduling.ipynb)**: Zero-Bubble Pipeline Parallelism (B/W backward split) and DeepSeek DualPipe bidirectional schedule simulation.
+- 📓 **[06_nccl_collective_algorithms_ring_vs_tree.ipynb](28-distributed-ml-systems-and-gpu-kernels/06_nccl_collective_algorithms_ring_vs_tree.ipynb)**: Distributed collective communication modeling: Ring vs Tree All-Reduce, Reduce-Scatter, All-Gather, and All-to-All.
+
+
+- 🔬 **[07_microscaling_fp8_fp4_mxfp4_quantization.ipynb](28-distributed-ml-systems-and-gpu-kernels/07_microscaling_fp8_fp4_mxfp4_quantization.ipynb)**: Next-Gen Hardware Numerics: OCP Microscaling (MXFP8/MXFP4) shared block exponents, stochastic rounding, and dynamic range.
+- 🔬 **[08_multi_head_latent_attention_mla_kv_compression.ipynb](28-distributed-ml-systems-and-gpu-kernels/08_multi_head_latent_attention_mla_kv_compression.ipynb)**: DeepSeek Multi-Head Latent Attention (MLA): Low-rank KV compression, decoupled RoPE, and up-projection absorption.
+- 🔬 **[09_disaggregated_prefill_and_decode_serving.ipynb](28-distributed-ml-systems-and-gpu-kernels/09_disaggregated_prefill_and_decode_serving.ipynb)**: LLM Serving Architecture: Disaggregated prefill/decode pools eliminating prefill interference on Time-Per-Output-Token.
+- 🔬 **[10_moe_auxiliary_free_load_balancing_and_capacity.ipynb](28-distributed-ml-systems-and-gpu-kernels/10_moe_auxiliary_free_load_balancing_and_capacity.ipynb)**: Large-Scale MoE Systems: Auxiliary-loss-free bias load balancing, capacity factor overflow, and hot-expert mitigation.
+- 🔬 **[11_elastic_checkpointing_and_cluster_goodput.ipynb](28-distributed-ml-systems-and-gpu-kernels/11_elastic_checkpointing_and_cluster_goodput.ipynb)**: Cluster Reliability: Effective training goodput under GPU failures, Young-Daly optimal checkpoint intervals, and async snapshots.
+- 🔬 **[12_selective_activation_checkpointing_solver.ipynb](28-distributed-ml-systems-and-gpu-kernels/12_selective_activation_checkpointing_solver.ipynb)**: Memory Optimization: Formulating selective activation checkpointing as a cost-benefit knapsack over transformer ops.
+---
+
+### 📍 Week 29: Causal Inference, Do-Calculus & Bayesian Machine Learning
+- 📓 **[01_structural_causal_models_and_d_separation.ipynb](29-causal-inference-and-bayesian-ml/01_structural_causal_models_and_d_separation.ipynb)**: Structural Causal Models (SCMs), chains/forks/colliders, Berkson's bias, and automated graph d-separation.
 
 ---
 
