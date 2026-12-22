@@ -22,6 +22,7 @@ Welcome to the **Machine Learning & Data Science Daily Lab**! This repository is
 - 🔬 **[11_sparse_matrices_csr_csc_coo_scratch.ipynb](01-python-data-science/11_sparse_matrices_csr_csc_coo_scratch.ipynb)**: Sparse matrix storage formats (CSR, CSC, COO) and Sparse Matrix-Vector Multiplication (SpMV) from scratch.
 - 🔬 **[12_svd_singular_value_decomposition_scratch.ipynb](01-python-data-science/12_svd_singular_value_decomposition_scratch.ipynb)**: Singular Value Decomposition ($A = U \Sigma V^T$), Eckart-Young low-rank approximation, and image compression.
 - 🔬 **[13_pseudo_inverse_moore_penrose_scratch.ipynb](01-python-data-science/13_pseudo_inverse_moore_penrose_scratch.ipynb)**: Moore-Penrose Pseudoinverse ($A^+$), condition numbers, and SVD numerical regularization.
+- 📓 **[NumPy_Mastery_Lab.ipynb](01-python-data-science/NumPy_Mastery_Lab.ipynb)**: Beginner lab: vectorization benchmark, array shapes, broadcasting rules, and a linear layer forward pass.
 ---
 
 ### 📍 Week 2: Advanced Data Wrangling & Cleaning
@@ -40,6 +41,7 @@ Welcome to the **Machine Learning & Data Science Daily Lab**! This repository is
 - 🔬 **[11_time_series_resampling_and_asof_joins.ipynb](02-pandas-data-wrangling/11_time_series_resampling_and_asof_joins.ipynb)**: Financial time-series resampling, custom calendar frequencies, and point-in-time `merge_asof` without lookahead bias.
 - 🔬 **[12_string_vectorization_and_regex_wrangling.ipynb](02-pandas-data-wrangling/12_string_vectorization_and_regex_wrangling.ipynb)**: High-speed vectorized string methods (`.str`), regex pattern extraction, and Unicode normalization (`NFKD`).
 - 🔬 **[13_streaming_chunked_etl_pipelines.ipynb](02-pandas-data-wrangling/13_streaming_chunked_etl_pipelines.ipynb)**: Out-of-core chunked ETL pipelines, memory-bounded batch processing, and generator-based streaming aggregations.
+- 📓 **[Pandas_Data_Cleaning_Lab.ipynb](02-pandas-data-wrangling/Pandas_Data_Cleaning_Lab.ipynb)**: Beginner lab: missing-value imputation, IQR outliers and Winsorization, multi-metric GroupBy, and category dtype memory savings.
 ---
 
 ### 📍 Week 3: Exploratory Data Analysis & Feature Engineering
@@ -76,6 +78,7 @@ Welcome to the **Machine Learning & Data Science Daily Lab**! This repository is
 - 🔬 **[11_huber_and_ransac_robust_regression.ipynb](04-supervised-learning/11_huber_and_ransac_robust_regression.ipynb)**: Robust regression against severe outliers: Huber loss piecewise gradient and RANSAC consensus fitting.
 - 🔬 **[12_multinomial_logistic_regression_scratch.ipynb](04-supervised-learning/12_multinomial_logistic_regression_scratch.ipynb)**: Softmax regression for multi-class classification, Cross-Entropy loss gradients, and Hessian updates.
 - 🔬 **[13_isotonic_regression_nonparametric_calibration.ipynb](04-supervised-learning/13_isotonic_regression_nonparametric_calibration.ipynb)**: Non-parametric monotonic regression via Pool Adjacent Violators Algorithm (PAVA) and probability calibration.
+- 📓 **[Supervised_Learning_Complete_Lab.ipynb](04-supervised-learning/Supervised_Learning_Complete_Lab.ipynb)**: Beginner lab: linear regression with gradient descent, regression metrics, Ridge vs Lasso, sigmoid, and classification metrics.
 ---
 
 ### 📍 Week 5: Tree-Based Algorithms & Ensemble Methods
@@ -94,6 +97,11 @@ Welcome to the **Machine Learning & Data Science Daily Lab**! This repository is
 - 🔬 **[11_extremely_randomized_trees_extratrees.ipynb](05-ensemble-algorithms/11_extremely_randomized_trees_extratrees.ipynb)**: ExtraTrees architecture: fully randomized split thresholds, variance reduction, and bias-variance analysis.
 - 🔬 **[12_partial_dependence_and_ale_plots.ipynb](05-ensemble-algorithms/12_partial_dependence_and_ale_plots.ipynb)**: Explainable AI (XAI): Partial Dependence Plots (PDP) vs Accumulated Local Effects (ALE) from scratch.
 - 🔬 **[13_xgboost_regularization_gamma_lambda.ipynb](05-ensemble-algorithms/13_xgboost_regularization_gamma_lambda.ipynb)**: XGBoost regularization mechanics: L1 ($alpha$), L2 ($lambda$), tree complexity ($gamma$), and split gain math.
+- 📓 **[01_entropy_and_information_gain.ipynb](05-ensemble-algorithms/01_entropy_and_information_gain.ipynb)**: Short intro: entropy and Gini impurity of pure vs mixed nodes.
+- 📓 **[02_decision_tree_scratch.ipynb](05-ensemble-algorithms/02_decision_tree_scratch.ipynb)**: Short intro: decision nodes, leaf nodes, and a minimal tree `Node` class.
+- 📓 **[03_random_forest_bagging.ipynb](05-ensemble-algorithms/03_random_forest_bagging.ipynb)**: Short intro: bootstrap sampling and majority voting across trees.
+- 📓 **[04_adaboost_sequential_weighting.ipynb](05-ensemble-algorithms/04_adaboost_sequential_weighting.ipynb)**: Short intro: raising the weight of misclassified samples.
+- 📓 **[05_gradient_boosting_xgboost_guide.ipynb](05-ensemble-algorithms/05_gradient_boosting_xgboost_guide.ipynb)**: Short intro: fitting residuals from an initial average prediction.
 ---
 
 ### 📍 Week 6: Unsupervised Learning & Dimensionality Reduction
@@ -494,6 +502,18 @@ Welcome to the **Machine Learning & Data Science Daily Lab**! This repository is
 
 ### 📍 Week 29: Causal Inference, Do-Calculus & Bayesian Machine Learning
 - 📓 **[01_structural_causal_models_and_d_separation.ipynb](29-causal-inference-and-bayesian-ml/01_structural_causal_models_and_d_separation.ipynb)**: Structural Causal Models (SCMs), chains/forks/colliders, Berkson's bias, and automated graph d-separation.
+
+---
+
+## 🚀 Getting Started
+```bash
+git clone https://github.com/mzb000/daily-tracker.git
+cd daily-tracker
+pip install -r requirements.txt
+jupyter lab
+```
+
+PyTorch is a large download and only `07-deep-learning-foundations/05_pytorch_tensor_fundamentals_and_autograd.ipynb` needs it. Remove `torch` from `requirements.txt` to skip it.
 
 ---
 
