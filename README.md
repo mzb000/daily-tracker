@@ -502,7 +502,19 @@ Welcome to the **Machine Learning & Data Science Daily Lab**! This repository is
 
 ### 📍 Week 29: Causal Inference, Do-Calculus & Bayesian Machine Learning
 - 📓 **[01_structural_causal_models_and_d_separation.ipynb](29-causal-inference-and-bayesian-ml/01_structural_causal_models_and_d_separation.ipynb)**: Structural Causal Models (SCMs), chains/forks/colliders, Berkson's bias, and automated graph d-separation.
+- 📓 **[02_do_calculus_backdoor_and_frontdoor_adjustment.ipynb](29-causal-inference-and-bayesian-ml/02_do_calculus_backdoor_and_frontdoor_adjustment.ipynb)**: Observational vs interventional distributions $P(Y \mid do(X))$, Backdoor adjustment, and unobserved-confounder Frontdoor formula.
+- 📓 **[03_instrumental_variables_and_two_stage_least_squares.ipynb](29-causal-inference-and-bayesian-ml/03_instrumental_variables_and_two_stage_least_squares.ipynb)**: Instrumental Variables (IV), exclusion restriction, weak-instrument F-statistic diagnostics, and 2SLS from scratch.
+- 📓 **[04_double_debiased_machine_learning_dml.ipynb](29-causal-inference-and-bayesian-ml/04_double_debiased_machine_learning_dml.ipynb)**: Double Machine Learning (DML), Neyman-orthogonal score equations, and K-fold cross-fitting for unbiased treatment effects.
+- 📓 **[05_difference_in_differences_and_synthetic_controls.ipynb](29-causal-inference-and-bayesian-ml/05_difference_in_differences_and_synthetic_controls.ipynb)**: Quasi-Experimental ML: Difference-in-Differences (DiD), parallel-trends diagnostics, and convex Synthetic Control weighting.
+- 📓 **[06_uplift_modeling_and_cate_meta_learners.ipynb](29-causal-inference-and-bayesian-ml/06_uplift_modeling_and_cate_meta_learners.ipynb)**: Uplift Modeling: S-, T-, X-, and Doubly Robust (DR) CATE meta-learners evaluated via Qini/AUUC targeting curves.
 
+
+- 🔬 **[07_variational_inference_and_elbo_mean_field.ipynb](29-causal-inference-and-bayesian-ml/07_variational_inference_and_elbo_mean_field.ipynb)**: Bayesian Inference: Deriving the ELBO, reverse-KL mode-seeking behavior, and Coordinate Ascent Variational Inference (CAVI).
+- 🔬 **[08_mcmc_metropolis_hastings_and_hmc_leapfrog.ipynb](29-causal-inference-and-bayesian-ml/08_mcmc_metropolis_hastings_and_hmc_leapfrog.ipynb)**: Exact Posterior Sampling: Detailed balance, Metropolis-Hastings acceptance, HMC leapfrog integration, and effective sample size.
+- 🔬 **[09_gaussian_processes_kernels_and_marginal_likelihood.ipynb](29-causal-inference-and-bayesian-ml/09_gaussian_processes_kernels_and_marginal_likelihood.ipynb)**: Non-Parametric Bayes: Gaussian Process Regression, RBF/Matern kernels, Cholesky posterior conditioning, and lengthscale selection.
+- 🔬 **[10_bayesian_optimization_expected_improvement.ipynb](29-causal-inference-and-bayesian-ml/10_bayesian_optimization_expected_improvement.ipynb)**: Sample-Efficient Optimization: GP surrogate loops comparing Expected Improvement (EI), UCB, and Probability of Improvement.
+- 🔬 **[11_bayesian_neural_networks_and_laplace_approximation.ipynb](29-causal-inference-and-bayesian-ml/11_bayesian_neural_networks_and_laplace_approximation.ipynb)**: Deep Uncertainty Quantification: Post-hoc Laplace approximation, linearized predictive variance, and OOD calibration.
+- 🔬 **[12_causal_discovery_pc_algorithm_and_notears.ipynb](29-causal-inference-and-bayesian-ml/12_causal_discovery_pc_algorithm_and_notears.ipynb)**: Learning Causal Graphs: Conditional independence testing (PC algorithm) and NOTEARS differentiable acyclicity optimization.
 ---
 
 ## 🚀 Getting Started
@@ -515,6 +527,22 @@ jupyter lab
 
 PyTorch is a large download and only `07-deep-learning-foundations/05_pytorch_tensor_fundamentals_and_autograd.ipynb` needs it. Remove `torch` from `requirements.txt` to skip it.
 
+---
+
+### 📍 Week 30: Geometric Deep Learning, Equivariance & Graph Transformers
+- 📓 **[01_symmetry_groups_invariance_and_equivariance.ipynb](30-geometric-dl-and-advanced-gnns/01_symmetry_groups_invariance_and_equivariance.ipynb)**: Bronstein's Geometric Deep Learning blueprint: Group actions, invariance vs equivariance proofs, and weight-sharing constraints.
+- 📓 **[02_graph_transformers_and_laplacian_pe.ipynb](30-geometric-dl-and-advanced-gnns/02_graph_transformers_and_laplacian_pe.ipynb)**: Graph Transformers (GraphGPS): Global attention over graphs, sign-invariant Laplacian PEs, and Random Walk Structural Encodings.
+- 📓 **[03_egnn_e_n_equivariant_graph_neural_networks.ipynb](30-geometric-dl-and-advanced-gnns/03_egnn_e_n_equivariant_graph_neural_networks.ipynb)**: E(n) Equivariant GNNs (EGNN): Scalar invariant message passing coupled with equivariant 3D coordinate updates.
+- 📓 **[04_hypergraph_neural_networks_incidence_conv.ipynb](30-geometric-dl-and-advanced-gnns/04_hypergraph_neural_networks_incidence_conv.ipynb)**: Higher-Order Graphs: Modeling multi-way interactions via hypergraph incidence convolution and hyperedge attention.
+- 📓 **[05_simplicial_complexes_and_topological_dl.ipynb](30-geometric-dl-and-advanced-gnns/05_simplicial_complexes_and_topological_dl.ipynb)**: Topological Deep Learning: Simplicial complexes, boundary matrices $B_1, B_2$, and Hodge Laplacian edge-flow convolution.
+- 📓 **[06_neural_sheaf_diffusion_heterophilic_graphs.ipynb](30-geometric-dl-and-advanced-gnns/06_neural_sheaf_diffusion_heterophilic_graphs.ipynb)**: Heterophilic GNNs: Cellular sheaf Laplacians, learned restriction maps, and overcoming oversmoothing on disassortative graphs.
+
+
+- 🔬 **[07_spectral_graph_wavelets_and_chebnet_filters.ipynb](30-geometric-dl-and-advanced-gnns/07_spectral_graph_wavelets_and_chebnet_filters.ipynb)**: Spectral Graph Theory: Chebyshev polynomial approximation (ChebNet) for localized bandpass spectral graph filters.
+- 🔬 **[08_scalable_gnn_training_clustergcn_graphsaint.ipynb](30-geometric-dl-and-advanced-gnns/08_scalable_gnn_training_clustergcn_graphsaint.ipynb)**: Billion-Edge GNN Systems: Subgraph mini-batching in Cluster-GCN and GraphSAINT importance sampling bias correction.
+- 🔬 **[09_discrete_graph_diffusion_digress_generation.ipynb](30-geometric-dl-and-advanced-gnns/09_discrete_graph_diffusion_digress_generation.ipynb)**: Generative Graphs: DiGress discrete categorical diffusion over adjacency tensors respecting molecular valency constraints.
+- 🔬 **[10_invariant_point_attention_alphafold_geometry.ipynb](30-geometric-dl-and-advanced-gnns/10_invariant_point_attention_alphafold_geometry.ipynb)**: Protein Structure Geometry: AlphaFold-style rigid backbone frames and SE(3)-invariant Invariant Point Attention (IPA).
+- 🔬 **[11_graph_contrastive_learning_dgi_and_grace.ipynb](30-geometric-dl-and-advanced-gnns/11_graph_contrastive_learning_dgi_and_grace.ipynb)**: Self-Supervised Graphs: Deep Graph Infomax (DGI) and GRACE dual-view contrastive pretraining without node labels.
 ---
 
 ## 🎯 Daily Cadence & Code Quality
