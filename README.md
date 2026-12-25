@@ -543,6 +543,20 @@ PyTorch is a large download and only `07-deep-learning-foundations/05_pytorch_te
 - 🔬 **[09_discrete_graph_diffusion_digress_generation.ipynb](30-geometric-dl-and-advanced-gnns/09_discrete_graph_diffusion_digress_generation.ipynb)**: Generative Graphs: DiGress discrete categorical diffusion over adjacency tensors respecting molecular valency constraints.
 - 🔬 **[10_invariant_point_attention_alphafold_geometry.ipynb](30-geometric-dl-and-advanced-gnns/10_invariant_point_attention_alphafold_geometry.ipynb)**: Protein Structure Geometry: AlphaFold-style rigid backbone frames and SE(3)-invariant Invariant Point Attention (IPA).
 - 🔬 **[11_graph_contrastive_learning_dgi_and_grace.ipynb](30-geometric-dl-and-advanced-gnns/11_graph_contrastive_learning_dgi_and_grace.ipynb)**: Self-Supervised Graphs: Deep Graph Infomax (DGI) and GRACE dual-view contrastive pretraining without node labels.
+- 🔬 **[12_knowledge_graph_reasoning_rotate_and_complex.ipynb](30-geometric-dl-and-advanced-gnns/12_knowledge_graph_reasoning_rotate_and_complex.ipynb)**: Relational Reasoning: RotatE complex-space rotations and ComplEx Hermitian dot products for multi-hop KG completion.
+---
+
+### 📍 Week 31: Reinforcement Learning Theory, Offline RL & Exploration
+- 📓 **[01_multi_armed_bandits_ucb_and_thompson_sampling.ipynb](31-reinforcement-learning-theory-and-offline-rl/01_multi_armed_bandits_ucb_and_thompson_sampling.ipynb)**: Exploration Theory: Lai-Robbins logarithmic regret lower bounds, UCB1 optimism, and Bayesian Thompson Sampling.
+- 📓 **[02_contextual_bandits_linucb_disjoint_models.ipynb](31-reinforcement-learning-theory-and-offline-rl/02_contextual_bandits_linucb_disjoint_models.ipynb)**: Contextual Bandits: Disjoint LinUCB ridge confidence ellipsoids and Sherman-Morrison online covariance updates.
+- 📓 **[03_off_policy_evaluation_ips_and_doubly_robust.ipynb](31-reinforcement-learning-theory-and-offline-rl/03_off_policy_evaluation_ips_and_doubly_robust.ipynb)**: Offline Policy Evaluation: Direct Method, Inverse Propensity Scoring (IPS), Weighted IPS, and Doubly Robust (DR) estimators.
+- 📓 **[04_conservative_q_learning_cql_offline_rl.ipynb](31-reinforcement-learning-theory-and-offline-rl/04_conservative_q_learning_cql_offline_rl.ipynb)**: Offline RL Foundations: Extrapolation error on unseen actions and Conservative Q-Learning (CQL) lower-bound penalties.
+- 📓 **[05_implicit_q_learning_iql_expectile_regression.ipynb](31-reinforcement-learning-theory-and-offline-rl/05_implicit_q_learning_iql_expectile_regression.ipynb)**: In-Sample Offline RL: Implicit Q-Learning (IQL) avoiding out-of-sample action queries via expectile regression and AWR.
+- 📓 **[06_decision_transformer_return_conditioned_rl.ipynb](31-reinforcement-learning-theory-and-offline-rl/06_decision_transformer_return_conditioned_rl.ipynb)**: RL as Sequence Modeling: Return-to-Go conditioning in Decision Transformers and trajectory stitching failure modes.
+
+
+- 🔬 **[07_distributional_rl_c51_and_quantile_dqn.ipynb](31-reinforcement-learning-theory-and-offline-rl/07_distributional_rl_c51_and_quantile_dqn.ipynb)**: Distributional Bellman Operators: Categorical C51 projection, Wasserstein QR-DQN, and risk-sensitive CVaR control.
+- 🔬 **[08_model_based_rl_dyna_q_and_muzero_planning.ipynb](31-reinforcement-learning-theory-and-offline-rl/08_model_based_rl_dyna_q_and_muzero_planning.ipynb)**: Sample-Efficient RL: Dyna-Q planning loops, compounding model bias, and MuZero value-equivalent latent dynamics.
 ---
 
 ## 🎯 Daily Cadence & Code Quality
