@@ -557,6 +557,27 @@ PyTorch is a large download and only `07-deep-learning-foundations/05_pytorch_te
 
 - 🔬 **[07_distributional_rl_c51_and_quantile_dqn.ipynb](31-reinforcement-learning-theory-and-offline-rl/07_distributional_rl_c51_and_quantile_dqn.ipynb)**: Distributional Bellman Operators: Categorical C51 projection, Wasserstein QR-DQN, and risk-sensitive CVaR control.
 - 🔬 **[08_model_based_rl_dyna_q_and_muzero_planning.ipynb](31-reinforcement-learning-theory-and-offline-rl/08_model_based_rl_dyna_q_and_muzero_planning.ipynb)**: Sample-Efficient RL: Dyna-Q planning loops, compounding model bias, and MuZero value-equivalent latent dynamics.
+- 🔬 **[09_hindsight_experience_replay_her_sparse_rewards.ipynb](31-reinforcement-learning-theory-and-offline-rl/09_hindsight_experience_replay_her_sparse_rewards.ipynb)**: Sparse-Reward RL: Universal Value Function Approximators (UVFA) and Hindsight Experience Replay (HER) goal relabeling.
+- 🔬 **[10_inverse_rl_maxent_and_gail_reward_recovery.ipynb](31-reinforcement-learning-theory-and-offline-rl/10_inverse_rl_maxent_and_gail_reward_recovery.ipynb)**: Inverse Reinforcement Learning: Resolving reward ambiguity with Maximum Entropy IRL and occupancy-measure matching.
+- 🔬 **[11_intrinsic_motivation_rnd_and_count_exploration.ipynb](31-reinforcement-learning-theory-and-offline-rl/11_intrinsic_motivation_rnd_and_count_exploration.ipynb)**: Deep Exploration: Count-based bonuses, Random Network Distillation (RND) novelty signals, and stochastic trap failure modes.
+- 🔬 **[12_safe_rl_constrained_mdp_lagrangian_dual.ipynb](31-reinforcement-learning-theory-and-offline-rl/12_safe_rl_constrained_mdp_lagrangian_dual.ipynb)**: Safe Control Theory: Constrained Markov Decision Processes (CMDPs), Lagrangian relaxation, and safety-constraint tracking.
+---
+
+### 📍 Week 32: Privacy-Preserving Machine Learning & Federated Systems
+- 📓 **[01_differential_privacy_laplace_and_gaussian_mechanisms.ipynb](32-privacy-preserving-and-federated-ml/01_differential_privacy_laplace_and_gaussian_mechanisms.ipynb)**: Mathematical $(\epsilon, \delta)$-Differential Privacy, sensitivity calibration, Laplace/Gaussian noise, and privacy composition.
+- 📓 **[02_dp_sgd_per_sample_clipping_and_noise.ipynb](32-privacy-preserving-and-federated-ml/02_dp_sgd_per_sample_clipping_and_noise.ipynb)**: Differentially Private Deep Learning: Per-sample gradient clipping, noise multiplier $\sigma$, and batch-size amplification.
+- 📓 **[03_renyi_dp_and_moments_accountant_composition.ipynb](32-privacy-preserving-and-federated-ml/03_renyi_dp_and_moments_accountant_composition.ipynb)**: Tight Privacy Accounting: Renyi Differential Privacy (RDP) orders $\alpha$, Poisson subsampling amplification, and $(\epsilon, \delta)$ conversion.
+- 📓 **[04_federated_averaging_fedavg_and_non_iid_drift.ipynb](32-privacy-preserving-and-federated-ml/04_federated_averaging_fedavg_and_non_iid_drift.ipynb)**: Federated Learning Core: FedAvg communication rounds, Dirichlet non-IID heterogeneity, and local-epoch client drift.
+- 📓 **[05_fedprox_and_scaffold_variance_reduction.ipynb](32-privacy-preserving-and-federated-ml/05_fedprox_and_scaffold_variance_reduction.ipynb)**: Heterogeneous FL Algorithms: FedProx proximal term $\mu$ and SCAFFOLD client/server control variates correcting drift.
+- 📓 **[06_secure_aggregation_and_additive_secret_sharing.ipynb](32-privacy-preserving-and-federated-ml/06_secure_aggregation_and_additive_secret_sharing.ipynb)**: Private Aggregation: Pairwise mask cancellation over finite fields and Shamir secret-sharing dropout recovery.
+
+
+- 🔬 **[07_homomorphic_encryption_for_private_linear_inference.ipynb](32-privacy-preserving-and-federated-ml/07_homomorphic_encryption_for_private_linear_inference.ipynb)**: Encrypted Inference: Modular additive homomorphic encryption, ciphertext linear layers, and polynomial activation approximations.
+- 🔬 **[08_vertical_federated_learning_and_private_set_intersection.ipynb](32-privacy-preserving-and-federated-ml/08_vertical_federated_learning_and_private_set_intersection.ipynb)**: Cross-Silo Privacy: Private Set Intersection (PSI) entity alignment and Vertical FL SplitNN gradient exchange.
+- 🔬 **[09_machine_unlearning_sisa_and_gradient_ascent.ipynb](32-privacy-preserving-and-federated-ml/09_machine_unlearning_sisa_and_gradient_ascent.ipynb)**: Right to Be Forgotten: Exact SISA sharded unlearning, approximate influence/gradient-ascent scrubbing, and retain-set utility.
+- 🔬 **[10_membership_inference_attacks_and_lira_auditing.ipynb](32-privacy-preserving-and-federated-ml/10_membership_inference_attacks_and_lira_auditing.ipynb)**: Empirical Privacy Auditing: Loss-based Membership Inference, Likelihood Ratio Attack (LiRA), and TPR@0.1%FPR risk.
+- 🔬 **[11_llm_statistical_watermarking_green_red_tokens.ipynb](32-privacy-preserving-and-federated-ml/11_llm_statistical_watermarking_green_red_tokens.ipynb)**: Provenance & Attribution: Kirchenbauer et al. green/red token watermarking, soft logit boost $\delta$, and one-proportion z-test.
+- 🔬 **[12_synthetic_data_privacy_dcr_and_disclosure_audit.ipynb](32-privacy-preserving-and-federated-ml/12_synthetic_data_privacy_dcr_and_disclosure_audit.ipynb)**: Safe Data Sharing: Distance to Closest Record (DCR), Nearest Neighbor Distance Ratio (NNDR), and singling-out audits.
 ---
 
 ## 🎯 Daily Cadence & Code Quality
