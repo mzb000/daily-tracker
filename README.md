@@ -580,6 +580,33 @@ PyTorch is a large download and only `07-deep-learning-foundations/05_pytorch_te
 - 🔬 **[12_synthetic_data_privacy_dcr_and_disclosure_audit.ipynb](32-privacy-preserving-and-federated-ml/12_synthetic_data_privacy_dcr_and_disclosure_audit.ipynb)**: Safe Data Sharing: Distance to Closest Record (DCR), Nearest Neighbor Distance Ratio (NNDR), and singling-out audits.
 ---
 
+### 📍 Week 33: AI Security, Adversarial Robustness & Automated Red-Teaming
+- 📓 **[01_adversarial_attacks_fgsm_and_pgd_scratch.ipynb](33-ai-security-and-red-teaming/01_adversarial_attacks_fgsm_and_pgd_scratch.ipynb)**: Adversarial ML Foundations: $\ell_\infty$-bounded FGSM and iterative PGD attacks exposing linear decision-boundary fragility.
+- 📓 **[02_adversarial_training_and_robustness_tradeoff.ipynb](33-ai-security-and-red-teaming/02_adversarial_training_and_robustness_tradeoff.ipynb)**: Robust Optimization: Madry min-max adversarial training, TRADES loss decomposition, and clean-vs-robust frontiers.
+- 📓 **[03_certified_robustness_randomized_smoothing.ipynb](33-ai-security-and-red-teaming/03_certified_robustness_randomized_smoothing.ipynb)**: Provable Defenses: Cohen et al. Randomized Smoothing, Neyman-Pearson certified $\ell_2$ radius, and abstention thresholds.
+- 📓 **[04_data_poisoning_and_backdoor_badnets_mechanics.ipynb](33-ai-security-and-red-teaming/04_data_poisoning_and_backdoor_badnets_mechanics.ipynb)**: Training-Time Threats: Triggered backdoor injection (BadNets), poison-rate sensitivity, and stealthy target-class hijacking.
+- 📓 **[05_backdoor_defenses_spectral_signatures_and_pruning.ipynb](33-ai-security-and-red-teaming/05_backdoor_defenses_spectral_signatures_and_pruning.ipynb)**: Sanitizing ML Pipelines: Spectral Signature SVD outlier detection, activation clustering, and neuron fine-pruning.
+- 📓 **[06_llm_jailbreak_optimization_gcg_mechanics.ipynb](33-ai-security-and-red-teaming/06_llm_jailbreak_optimization_gcg_mechanics.ipynb)**: LLM Threat Modeling: Greedy Coordinate Gradient (GCG) discrete suffix search math and refusal-basin vulnerability.
+
+
+- 🔬 **[07_indirect_prompt_injection_and_privilege_separation.ipynb](33-ai-security-and-red-teaming/07_indirect_prompt_injection_and_privilege_separation.ipynb)**: Agentic Security: Indirect prompt injection in retrieved documents, Dual-LLM privilege separation, and data-control firewalls.
+- 🔬 **[08_model_extraction_and_query_budget_defenses.ipynb](33-ai-security-and-red-teaming/08_model_extraction_and_query_budget_defenses.ipynb)**: IP Protection in ML APIs: Black-box active model stealing, fidelity metrics, and top-k/rounding perturbation defenses.
+- 🔬 **[09_perplexity_filters_and_input_output_guardrails.ipynb](33-ai-security-and-red-teaming/09_perplexity_filters_and_input_output_guardrails.ipynb)**: Layered LLM Defenses: N-gram/perplexity adversarial suffix detectors, false-positive calibration, and guardrail cascades.
+- 🔬 **[10_automated_red_teaming_and_asr_evaluation_harness.ipynb](33-ai-security-and-red-teaming/10_automated_red_teaming_and_asr_evaluation_harness.ipynb)**: Continuous Security Eval: Automated red-teaming harnesses, taxonomy coverage, multi-turn escalation, and Wilson CI for ASR.
+- 🔬 **[11_circuit_breakers_and_representation_rerouting.ipynb](33-ai-security-and-red-teaming/11_circuit_breakers_and_representation_rerouting.ipynb)**: Internal Safety Controls: Circuit Breakers (RR) interrupting harmful hidden trajectories before unsafe token generation.
+- 🔬 **[12_ml_supply_chain_security_safetensors_and_signing.ipynb](33-ai-security-and-red-teaming/12_ml_supply_chain_security_safetensors_and_signing.ipynb)**: Artifact Security: Why Pickle enables RCE, parsing SafeTensors JSON headers safely, and cryptographic model attestation.
+---
+
+### 📍 Week 34: Scientific Machine Learning, PINNs & Neural Operators
+- 📓 **[01_physics_informed_neural_networks_pinn_scratch.ipynb](34-scientific-ml-and-pinns/01_physics_informed_neural_networks_pinn_scratch.ipynb)**: Physics-Informed Neural Networks (PINNs): Embedding governing differential equations and boundary conditions into loss functions.
+- 📓 **[02_higher_order_autodiff_and_dual_numbers.ipynb](34-scientific-ml-and-pinns/02_higher_order_autodiff_and_dual_numbers.ipynb)**: Exact Scientific Differentiation: Dual numbers, truncated Taylor jets, and avoiding finite-difference cancellation error.
+- 📓 **[03_spectral_bias_and_fourier_feature_networks.ipynb](34-scientific-ml-and-pinns/03_spectral_bias_and_fourier_feature_networks.ipynb)**: NTK Spectral Bias: Why standard MLPs struggle with high-frequency physics and how Random Fourier Features resolve it.
+- 📓 **[04_neural_odes_rk4_and_adjoint_sensitivity.ipynb](34-scientific-ml-and-pinns/04_neural_odes_rk4_and_adjoint_sensitivity.ipynb)**: Continuous-Depth Models: Neural ODEs with Runge-Kutta (RK4) solvers and constant-memory reverse-time adjoint gradients.
+- 📓 **[05_hamiltonian_neural_networks_energy_conservation.ipynb](34-scientific-ml-and-pinns/05_hamiltonian_neural_networks_energy_conservation.ipynb)**: Physics-Preserving Dynamics: Hamiltonian Neural Networks (HNNs) enforcing symplectic phase-space conservation over long rollouts.
+- 📓 **[06_symplectic_integrators_vs_euler_long_rollouts.ipynb](34-scientific-ml-and-pinns/06_symplectic_integrators_vs_euler_long_rollouts.ipynb)**: Numerical Dynamics Stability: Phase-space volume preservation and bounded energy error in symplectic Verlet integrators.
+
+---
+
 ## 🎯 Daily Cadence & Code Quality
 - **Pure Jupyter Notebook Format (`.ipynb`)**: Directly viewable in your browser on GitHub.
 - **Deep Explanations**: Theory, math derivations, line-by-line commentary, and interview Q&As.
