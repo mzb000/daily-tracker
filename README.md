@@ -605,6 +605,35 @@ PyTorch is a large download and only `07-deep-learning-foundations/05_pytorch_te
 - 📓 **[05_hamiltonian_neural_networks_energy_conservation.ipynb](34-scientific-ml-and-pinns/05_hamiltonian_neural_networks_energy_conservation.ipynb)**: Physics-Preserving Dynamics: Hamiltonian Neural Networks (HNNs) enforcing symplectic phase-space conservation over long rollouts.
 - 📓 **[06_symplectic_integrators_vs_euler_long_rollouts.ipynb](34-scientific-ml-and-pinns/06_symplectic_integrators_vs_euler_long_rollouts.ipynb)**: Numerical Dynamics Stability: Phase-space volume preservation and bounded energy error in symplectic Verlet integrators.
 
+
+- 🔬 **[07_fourier_neural_operator_fno_spectral_conv.ipynb](34-scientific-ml-and-pinns/07_fourier_neural_operator_fno_spectral_conv.ipynb)**: Operator Learning: Fourier Neural Operators (FNO), truncated frequency-mode weights, and zero-shot super-resolution.
+- 🔬 **[08_deeponet_branch_trunk_operator_learning.ipynb](34-scientific-ml-and-pinns/08_deeponet_branch_trunk_operator_learning.ipynb)**: Universal Operator Networks: DeepONet branch-and-trunk architecture mapping entire input functions to continuous outputs.
+- 🔬 **[09_sindy_sparse_identification_nonlinear_dynamics.ipynb](34-scientific-ml-and-pinns/09_sindy_sparse_identification_nonlinear_dynamics.ipynb)**: Equation Discovery: SINDy candidate polynomial libraries and STLSQ sparsity recovering governing laws from measurements.
+- 🔬 **[10_differentiable_physics_and_trajectory_control.ipynb](34-scientific-ml-and-pinns/10_differentiable_physics_and_trajectory_control.ipynb)**: Differentiable Simulators: End-to-end gradient descent through multi-step physical dynamics for inverse design and control.
+- 🔬 **[11_active_learning_surrogates_for_expensive_sims.ipynb](34-scientific-ml-and-pinns/11_active_learning_surrogates_for_expensive_sims.ipynb)**: Multi-Fidelity SciML: Residual co-kriging/surrogate modeling and variance-driven active sampling for costly simulations.
+- 🔬 **[12_conservation_laws_and_hard_physical_constraints.ipynb](34-scientific-ml-and-pinns/12_conservation_laws_and_hard_physical_constraints.ipynb)**: Guaranteed Physics Compliance: Soft PINN penalties vs hard projection layers ensuring zero mass/conservation violation.
+---
+
+### 📍 Week 35: Production MLOps, LLM Evaluation & Reliability Engineering
+- 📓 **[01_statistical_eval_paired_bootstrap_significance.ipynb](35-mlops-and-llm-evaluation-engineering/01_statistical_eval_paired_bootstrap_significance.ipynb)**: Rigorous Model Comparison: Paired bootstrap tests, McNemar discordance significance, and benchmark sample-size power.
+- 📓 **[02_arena_elo_and_bradley_terry_leaderboards.ipynb](35-mlops-and-llm-evaluation-engineering/02_arena_elo_and_bradley_terry_leaderboards.ipynb)**: Preference Leaderboards: Why online Elo depends on match order and how Bradley-Terry MLE yields stable confidence intervals.
+- 📓 **[03_rubric_judge_calibration_and_bias_correction.ipynb](35-mlops-and-llm-evaluation-engineering/03_rubric_judge_calibration_and_bias_correction.ipynb)**: Calibrated Auto-Evals: Position-swap consensus, Krippendorff's alpha, and Rogan-Gladen estimator correction for judge error.
+- 📓 **[04_unbiased_pass_at_k_and_agent_trajectory_grading.ipynb](35-mlops-and-llm-evaluation-engineering/04_unbiased_pass_at_k_and_agent_trajectory_grading.ipynb)**: Coding & Agent Benchmarks: Numerically stable combinatorial pass@k, trajectory milestone grading, and step-cost ratios.
+- 📓 **[05_benchmark_contamination_detection_mink_and_ngrams.ipynb](35-mlops-and-llm-evaluation-engineering/05_benchmark_contamination_detection_mink_and_ngrams.ipynb)**: Eval Integrity: Detecting benchmark memorization using MinHash n-gram overlap, Min-K% probability, and canary strings.
+- 📓 **[06_production_embedding_drift_mmd_and_failure_clusters.ipynb](35-mlops-and-llm-evaluation-engineering/06_production_embedding_drift_mmd_and_failure_clusters.ipynb)**: Post-Deployment Monitoring: Kernel Maximum Mean Discrepancy (MMD) drift alerts and unsupervised error-slice triage.
+
+
+- 🔬 **[07_prompt_regression_suites_and_golden_release_gates.ipynb](35-mlops-and-llm-evaluation-engineering/07_prompt_regression_suites_and_golden_release_gates.ipynb)**: CI/CD for LLMs: Versioned prompt registries, non-inferiority regression gates, and automated rollback triggers.
+- 🔬 **[08_cost_latency_quality_model_routing_cascades.ipynb](35-mlops-and-llm-evaluation-engineering/08_cost_latency_quality_model_routing_cascades.ipynb)**: Inference Economics: Query-difficulty routers and confidence-gated cascades cutting API/GPU spend by 60%+ at parity.
+- 🔬 **[09_semantic_caching_and_threshold_optimization.ipynb](35-mlops-and-llm-evaluation-engineering/09_semantic_caching_and_threshold_optimization.ipynb)**: Low-Latency AI Systems: Vector semantic caching, ROC threshold selection for false-hit risk, and TTL invalidation.
+- 🔬 **[10_ai_gateway_rate_limiting_and_circuit_breakers.ipynb](35-mlops-and-llm-evaluation-engineering/10_ai_gateway_rate_limiting_and_circuit_breakers.ipynb)**: Production Resilience: Dual RPM/TPM token-bucket limiters, sliding-window error circuit breakers, and fallback routing.
+- 🔬 **[11_online_feedback_flywheels_and_hard_negative_mining.ipynb](35-mlops-and-llm-evaluation-engineering/11_online_feedback_flywheels_and_hard_negative_mining.ipynb)**: Continuous Improvement: Turning implicit user corrections and retrieval misses into high-leverage hard-negative data.
+- 🔬 **[12_model_governance_cards_and_incident_slo_runbooks.ipynb](35-mlops-and-llm-evaluation-engineering/12_model_governance_cards_and_incident_slo_runbooks.ipynb)**: Enterprise AI Operations: Latency/quality SLO error budgets, multi-window burn-rate alerts, and automated model cards.
+---
+
+### 📍 Week 36: State Space Models, Linear Attention & Long-Context Architectures
+- 📓 **[01_continuous_ssm_discretization.ipynb](36-state-space-models-and-long-context/01_continuous_ssm_discretization.ipynb)**: Implements continuous-time linear state space models and compares zero-order hold and bilinear discretization methods from scratch.
+
 ---
 
 ## 🎯 Daily Cadence & Code Quality
